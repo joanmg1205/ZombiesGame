@@ -1,0 +1,20 @@
+{
+  "Group": "app.snowcode",
+  "Name": "ZombiesGame",
+  "Version": "${version}",
+  "Description": "A round-based Zombies game mode plugin for Hytale servers",
+  "Authors": [
+    {
+      "Name": "SnowCode",
+      "Email": "contact@snowcode.app",
+      "Url": "https://snowcode.app"
+    }
+  ],
+  "Website": "https://snowcode.app/zombies",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "Main": "app.snowcode.zombies.ZombiesPlugin"
+}
